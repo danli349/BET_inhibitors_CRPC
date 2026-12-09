@@ -1,0 +1,217 @@
+{
+  "fileVersions": {
+    "inMeta": {
+      "fname": "/mnt/d/R/seurat/Shipra/prostate PDX/human_only/cb_workspace/cellbrowser_raw_data/meta.tsv",
+      "md5": "0426936ed6",
+      "size": 187622,
+      "mtime": "2026-12-09 19:18:45"
+    },
+    "colors:cell_type": {
+      "fname": "/mnt/d/R/seurat/Shipra/prostate PDX/human_only/cb_workspace/cellbrowser_raw_data/cellbrowser_raw_data/cell_type_colors.tsv",
+      "md5": "0df6413805",
+      "size": 96,
+      "mtime": "2026-12-09 19:13:18"
+    },
+    "outMeta": {
+      "fname": "my_interactive_portal/BET_inhibitors_CRPC/meta.tsv",
+      "md5": "0426936ed6",
+      "size": 187622,
+      "mtime": "2026-12-09 19:18:45"
+    },
+    "inMatrix": {
+      "fname": "/mnt/d/R/seurat/Shipra/prostate PDX/human_only/cb_workspace/cellbrowser_raw_data/exprMatrix.tsv.gz",
+      "md5": "5fbfacd65f",
+      "size": 85154998,
+      "mtime": "2026-12-09 19:18:22"
+    },
+    "exprMatrix": {
+      "fname": "my_interactive_portal/BET_inhibitors_CRPC/exprMatrix.json",
+      "md5": "b56f9692ac",
+      "size": 643651,
+      "mtime": "2026-12-09 19:19:05"
+    },
+    "outMatrix": {
+      "fname": "my_interactive_portal/BET_inhibitors_CRPC/exprMatrix.tsv.gz",
+      "md5": "5fbfacd65f",
+      "size": 85154998,
+      "mtime": "2026-12-09 19:18:47"
+    },
+    "conf": {
+      "fname": "/mnt/d/R/seurat/Shipra/prostate PDX/human_only/cb_workspace/cellbrowser_raw_data/cellbrowser.conf",
+      "md5": "b0ddc0ebf5",
+      "size": 1079,
+      "mtime": "2026-12-09 19:18:45"
+    }
+  },
+  "sampleCount": 3650,
+  "matrixWasFiltered": false,
+  "metaFields": [
+    {
+      "name": "cellId",
+      "label": "cellId",
+      "type": "uniqueString",
+      "maxSize": 22,
+      "diffValCount": 3650,
+      "md5": "42f8cfb1da"
+    },
+    {
+      "name": "cell_type",
+      "label": "cell_type",
+      "type": "enum",
+      "colors": [
+        "d60000",
+        "8c3bff",
+        "018700",
+        "00acc6",
+        "97ff00"
+      ],
+      "valCounts": [
+        [
+          "Cluster1",
+          1599
+        ],
+        [
+          "Cluster2",
+          1043
+        ],
+        [
+          "Cluster3",
+          559
+        ],
+        [
+          "Cluster4",
+          396
+        ],
+        [
+          "Cluster5",
+          53
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 5,
+      "md5": "772abe056f"
+    },
+    {
+      "name": "sample",
+      "label": "sample",
+      "type": "enum",
+      "valCounts": [
+        [
+          "Vehicle",
+          1827
+        ],
+        [
+          "Pelabresib",
+          1823
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "d195e3d48d"
+    },
+    {
+      "name": "replicate",
+      "label": "replicate",
+      "type": "enum",
+      "valCounts": [
+        [
+          "Pelabresib_2",
+          1102
+        ],
+        [
+          "Vehicle_1",
+          929
+        ],
+        [
+          "Vehicle_2",
+          898
+        ],
+        [
+          "Pelabresib_1",
+          721
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 4,
+      "md5": "2a9d17ee5a"
+    }
+  ],
+  "matrixArrType": "Float32",
+  "labelField": "cell_type",
+  "coords": [
+    {
+      "name": "coords_0",
+      "shortLabel": "UMAP",
+      "md5": "9d95b91a7d",
+      "gzip": true,
+      "minX": -0.7686434,
+      "maxX": 12.99146,
+      "minY": -5.1989403,
+      "maxY": 7.0369635,
+      "type": "Float32",
+      "textFname": "UMAP.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    }
+  ],
+  "hasFiles": [
+    "datasetDesc"
+  ],
+  "topMarkers": {
+    "Cluster1": [
+      "RPL30"
+    ],
+    "Cluster2": [
+      "KCNQ1OT1"
+    ],
+    "Cluster3": [
+      "HIST1H1C"
+    ],
+    "Cluster4": [
+      "CKS1B"
+    ],
+    "Cluster5": [
+      "POLQ"
+    ]
+  },
+  "markers": [
+    {
+      "name": "markers_0",
+      "shortLabel": "Cluster Markers",
+      "clusterList": [
+        "Cluster1",
+        "Cluster2",
+        "Cluster3",
+        "Cluster4",
+        "Cluster5"
+      ]
+    }
+  ],
+  "quickGenes": [
+    [
+      "RPL30",
+      "Cluster1"
+    ],
+    [
+      "KCNQ1OT1",
+      "Cluster2"
+    ],
+    [
+      "HIST1H1C",
+      "Cluster3"
+    ],
+    [
+      "CKS1B",
+      "Cluster4"
+    ],
+    [
+      "POLQ",
+      "Cluster5"
+    ]
+  ],
+  "shortLabel": "BET_inhibitors_CRPC",
+  "defColorField": "cell_type",
+  "name": "BET_inhibitors_CRPC",
+  "firstBuildTime": "2026-12-09T14:19:07.101986",
+  "lastBuildTime": "2026-12-09T14:19:07.101994",
+  "md5": "b556be5b8b"
+}

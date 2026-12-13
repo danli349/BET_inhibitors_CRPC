@@ -4,43 +4,37 @@
       "fname": "/mnt/d/R/seurat/Shipra/prostate PDX/human_only/cb_workspace/cellbrowser_raw_data/meta.tsv",
       "md5": "0426936ed6",
       "size": 187622,
-      "mtime": "2026-12-09 19:18:45"
-    },
-    "colors:cell_type": {
-      "fname": "/mnt/d/R/seurat/Shipra/prostate PDX/human_only/cb_workspace/cellbrowser_raw_data/cellbrowser_raw_data/cell_type_colors.tsv",
-      "md5": "0df6413805",
-      "size": 96,
-      "mtime": "2026-12-09 19:13:18"
+      "mtime": "2026-12-13 03:01:41"
     },
     "outMeta": {
       "fname": "my_interactive_portal/BET_inhibitors_CRPC/meta.tsv",
       "md5": "0426936ed6",
       "size": 187622,
-      "mtime": "2026-12-09 19:18:45"
+      "mtime": "2026-12-13 03:01:41"
     },
     "inMatrix": {
       "fname": "/mnt/d/R/seurat/Shipra/prostate PDX/human_only/cb_workspace/cellbrowser_raw_data/exprMatrix.tsv.gz",
-      "md5": "5fbfacd65f",
-      "size": 85154998,
-      "mtime": "2026-12-09 19:18:22"
+      "md5": "6279682f09",
+      "size": 71686864,
+      "mtime": "2026-12-13 03:01:20"
     },
     "exprMatrix": {
       "fname": "my_interactive_portal/BET_inhibitors_CRPC/exprMatrix.json",
-      "md5": "b56f9692ac",
-      "size": 643651,
-      "mtime": "2026-12-09 19:19:05"
+      "md5": "6b9788310d",
+      "size": 650205,
+      "mtime": "2026-12-13 03:01:58"
     },
     "outMatrix": {
       "fname": "my_interactive_portal/BET_inhibitors_CRPC/exprMatrix.tsv.gz",
-      "md5": "5fbfacd65f",
-      "size": 85154998,
-      "mtime": "2026-12-09 19:18:47"
+      "md5": "6279682f09",
+      "size": 71686864,
+      "mtime": "2026-12-13 03:01:42"
     },
     "conf": {
       "fname": "/mnt/d/R/seurat/Shipra/prostate PDX/human_only/cb_workspace/cellbrowser_raw_data/cellbrowser.conf",
-      "md5": "b0ddc0ebf5",
-      "size": 1079,
-      "mtime": "2026-12-09 19:18:45"
+      "md5": "31cf5c33bd",
+      "size": 1017,
+      "mtime": "2026-12-13 03:01:41"
     }
   },
   "sampleCount": 3650,
@@ -52,19 +46,12 @@
       "type": "uniqueString",
       "maxSize": 22,
       "diffValCount": 3650,
-      "md5": "42f8cfb1da"
+      "md5": "1560b2afda"
     },
     {
       "name": "cell_type",
       "label": "cell_type",
       "type": "enum",
-      "colors": [
-        "d60000",
-        "8c3bff",
-        "018700",
-        "00acc6",
-        "97ff00"
-      ],
       "valCounts": [
         [
           "Cluster1",
@@ -89,7 +76,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 5,
-      "md5": "772abe056f"
+      "md5": "3388fb1663"
     },
     {
       "name": "sample",
@@ -107,7 +94,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 2,
-      "md5": "d195e3d48d"
+      "md5": "0b458b42b7"
     },
     {
       "name": "replicate",
@@ -133,7 +120,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 4,
-      "md5": "2a9d17ee5a"
+      "md5": "3ad0499df7"
     }
   ],
   "matrixArrType": "Float32",
@@ -142,7 +129,7 @@
     {
       "name": "coords_0",
       "shortLabel": "UMAP",
-      "md5": "9d95b91a7d",
+      "md5": "84d6f9d17d",
       "gzip": true,
       "minX": -0.7686434,
       "maxX": 12.99146,
@@ -158,19 +145,39 @@
   ],
   "topMarkers": {
     "Cluster1": [
-      "RPL30"
+      "RPL30",
+      "RPS14",
+      "RPS18",
+      "RPLP1",
+      "PHLDA2"
     ],
     "Cluster2": [
-      "KCNQ1OT1"
+      "KCNQ1OT1",
+      "PPP3CA",
+      "CADM2",
+      "FTX",
+      "NEAT1"
     ],
     "Cluster3": [
-      "HIST1H1C"
+      "HIST1H1C",
+      "HIST1H2BG",
+      "HIST3H2A",
+      "NPC2",
+      "HIST1H2AE"
     ],
     "Cluster4": [
-      "CKS1B"
+      "CKS1B",
+      "TK1",
+      "CENPF",
+      "PRC1",
+      "H2AFZ"
     ],
     "Cluster5": [
-      "POLQ"
+      "POLQ",
+      "ASPM",
+      "TACC3",
+      "SMC4",
+      "MIS18BP1"
     ]
   },
   "markers": [
@@ -192,7 +199,31 @@
       "Cluster1"
     ],
     [
+      "RPS14",
+      "Cluster1"
+    ],
+    [
+      "RPS18",
+      "Cluster1"
+    ],
+    [
+      "RPLP1",
+      "Cluster1"
+    ],
+    [
       "KCNQ1OT1",
+      "Cluster2"
+    ],
+    [
+      "PPP3CA",
+      "Cluster2"
+    ],
+    [
+      "CADM2",
+      "Cluster2"
+    ],
+    [
+      "FTX",
       "Cluster2"
     ],
     [
@@ -200,18 +231,54 @@
       "Cluster3"
     ],
     [
+      "HIST1H2BG",
+      "Cluster3"
+    ],
+    [
+      "HIST3H2A",
+      "Cluster3"
+    ],
+    [
+      "NPC2",
+      "Cluster3"
+    ],
+    [
       "CKS1B",
       "Cluster4"
     ],
     [
+      "TK1",
+      "Cluster4"
+    ],
+    [
+      "CENPF",
+      "Cluster4"
+    ],
+    [
+      "PRC1",
+      "Cluster4"
+    ],
+    [
       "POLQ",
+      "Cluster5"
+    ],
+    [
+      "ASPM",
+      "Cluster5"
+    ],
+    [
+      "TACC3",
+      "Cluster5"
+    ],
+    [
+      "SMC4",
       "Cluster5"
     ]
   ],
   "shortLabel": "BET_inhibitors_CRPC",
   "defColorField": "cell_type",
   "name": "BET_inhibitors_CRPC",
-  "firstBuildTime": "2026-12-09T14:19:07.101986",
-  "lastBuildTime": "2026-12-09T14:19:07.101994",
-  "md5": "b556be5b8b"
+  "firstBuildTime": "2026-12-12T22:01:58.791055",
+  "lastBuildTime": "2026-12-12T22:01:58.791063",
+  "md5": "79fcc36f51"
 }

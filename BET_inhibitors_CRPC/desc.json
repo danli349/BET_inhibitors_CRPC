@@ -1,6 +1,14 @@
 {
-  "coordFiles": [
-    "UMAP.coords.tsv.gz"
-  ],
-  "matrixFile": "my_interactive_portal/BET_inhibitors_CRPC/exprMatrix.tsv.gz"
+  "title": "BET_inhibitors_CRPC",
+  "abstract": "Single-cell RNA-seq data of the BET_inhibitors_CRPC project.",
+  "images": [
+    {
+      "file": "../img/umapumap_leiden.png",
+      "caption": "UMAP Leiden Clusters"
+    },
+    {
+      "file": "../img/umap_adata_clusters_each_sample.png",
+      "caption": "UMAP Clusters by Sample"
+    }
+  ]
 }

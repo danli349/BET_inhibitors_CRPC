@@ -1,0 +1,27 @@
+[
+  {
+    "categoryLabel": "UMAP Overview",
+    "categoryImageSets": [
+      {
+        "setLabel": "UMAP Leiden Clusters",
+        "images": [
+          {
+            "label": "UMAP Leiden Clusters",
+            "file": "../img/umapumap_leiden.png",
+            "thumb": "../img/umapumap_leiden.png"
+          }
+        ]
+      },
+      {
+        "setLabel": "UMAP Clusters by Sample",
+        "images": [
+          {
+            "label": "UMAP Clusters by Sample",
+            "file": "../img/umap_adata_clusters_each_sample.png",
+            "thumb": "../img/umap_adata_clusters_each_sample.png"
+          }
+        ]
+      }
+    ]
+  }
+]
